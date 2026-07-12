@@ -1,6 +1,6 @@
 body {
     font-family: 'Segoe UI', sans-serif;
-    background: linear-gradient(135deg, #f3e8ff, #ffe4f2);
+    background: linear-gradient(135deg, #e596af, #f7cfe4);
     display: flex;
     justify-content: center;
     align-items: center;
@@ -17,19 +17,19 @@ body {
 }
 
 h1 {
-    color: #9d4edd;
+    color: #573287;
     margin-bottom: 20px;
 }
 
 .timer {
     font-size: 60px;
     font-weight: bold;
-    color: #c77dff;
+    color: #3e2552;
     margin: 20px 0;
 }
 
 #session-label {
-    color: #ff66b2;
+    color: #89104c;
     margin-bottom: 20px;
     font-weight: 500;
 }
